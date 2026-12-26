@@ -1,4 +1,4 @@
-<a href="https://github.com/Ephrayyy/Mini-CLIP-from-Scratch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banniere-dark.svg"><img src="assets/banniere-light.svg" alt="Ephraïm Kossonou, étudiant en IA et data science à Paris. Démo de Mini-CLIP : la phrase « a green triangle left of a blue circle » retrouve la bonne image parmi 100." width="100%"></picture></a>
+<a href="https://github.com/Kingflow-23/RepWise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banniere-dark.svg"><img src="assets/banniere-light.svg" alt="Ephraïm Kossonou, étudiant en IA et data science à Paris. Exemple RepWise : les séances manquées lundi et mercredi sont proposées vendredi et samedi." width="100%"></picture></a>
 
 J’aime construire des modèles et des pipelines de bout en bout, puis vérifier ce qu’ils savent faire.
 
@@ -7,16 +7,16 @@ J’aime construire des modèles et des pipelines de bout en bout, puis vérifie
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Ephrayyy/Mini-CLIP-from-Scratch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mini-clip-dark.svg"><img src="assets/mini-clip-light.svg" alt="Le Transformer réussit le test de permutation de relation à 100 %, le sac de mots à 51,3 %" width="100%"></picture></a>
-<h3><a href="https://github.com/Ephrayyy/Mini-CLIP-from-Scratch">Mini-CLIP from scratch</a></h3>
-<p>Un modèle qui relie texte et image, entraîné sans aucun poids préentraîné. 18 modèles comparés pour savoir s’il comprend vraiment les relations ou s’il compte juste les mots.</p>
-<p><em>PyTorch, Transformer, CNN</em></p>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/Kingflow-23/RepWise"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repwise-dark.svg"><img src="assets/repwise-light.svg" alt="Un orchestrateur et cinq agents spécialisés" width="100%"></picture></a>
 <h3><a href="https://github.com/Kingflow-23/RepWise">RepWise</a></h3>
 <p>Un coach sportif multi-agents qui tourne en local et cite ses sources. Projet d’équipe : j’ai notamment construit le système multi-agents, l’évaluation et les tests automatiques.</p>
 <p><em>LangGraph, MCP, RAG, FastAPI, Ollama</em></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Ephrayyy/Mini-CLIP-from-Scratch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mini-clip-dark.svg"><img src="assets/mini-clip-light.svg" alt="Le Transformer réussit le test de permutation de relation à 100 %, le sac de mots à 51,3 %" width="100%"></picture></a>
+<h3><a href="https://github.com/Ephrayyy/Mini-CLIP-from-Scratch">Mini-CLIP from scratch</a></h3>
+<p>Un modèle qui relie texte et image, entraîné sans aucun poids préentraîné. 18 modèles comparés pour savoir s’il comprend vraiment les relations ou s’il compte juste les mots.</p>
+<p><em>PyTorch, Transformer, CNN</em></p>
 </td>
 </tr>
 <tr>
